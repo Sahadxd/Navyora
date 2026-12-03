@@ -39,7 +39,7 @@ Navyora is a full-stack web application that helps home-based artisans, bakers, 
 - **Visual post builder** — 4 templates, 6 color themes, 5 illustration styles, real-time preview
 - **First-customer outreach** — editable WhatsApp message templates
 - **Improvement tracker** — checklist with progress bar and dynamic price potential
-- **Growth roadmap** — 3 levels: Start → Expand → Scale with delivery guidance
+- **Growth roadmap** — 3 levels : Start → Expand → Scale with delivery guidance
 - **AI Companion chat** — context-aware business mentor with quick questions
 - **Business dashboard** — order management, revenue tracking, creator profile, currency/settings
 - **Dark/Light theme** — toggle across the entire dashboard
@@ -131,4 +131,4 @@ The app runs as a single Express process. Deploy on any Node.js platform:
 
 ## License
 
-MIT
+  MIT
