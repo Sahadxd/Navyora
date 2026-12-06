@@ -436,7 +436,7 @@ Always ensure suggested prices are highly appropriate for beginner craftspeople/
     res.status(500).json({ error: error.message || "Failed to analyze product image. Check if your API secret is set correctly." });
   }
 });
-
+// dont forget to check that file i had sent u afhh
 // AI Companion Chat Endpoint
 app.post("/api/companion-chat", async (req, res) => {
   const { 
@@ -452,6 +452,7 @@ app.post("/api/companion-chat", async (req, res) => {
     userMessage 
   } = req.body;
 
+  
   if (!userMessage) {
     res.status(400).json({ error: "User message is empty." });
     return;
@@ -558,6 +559,8 @@ When discussing selling, scaling, or reaching customers, refer strictly to the 3
     res.status(500).json({ error: error.message || "Failed to contact Navyora Companion. Check your server API key configuration." });
   }
 });
+
+// the api key is with jaat
 
 // Setup development or production server
 async function startServer() {
